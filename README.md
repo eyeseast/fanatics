@@ -2,7 +2,7 @@
 
 Current prices:
 
-- [Diamond Concept: The Diamond Guard Frame, Shield, Elegant, Pedal by Xande Ribeiro](https://bjjfanatics.com/products/diamond-concept-of-defense-by-xande-ribeiro):  ($79)
+- [Diamond Concept: The Diamond Guard Frame, Shield, Elegant, Pedal by Xande Ribeiro](https://bjjfanatics.com/products/diamond-concept-of-defense-by-xande-ribeiro): $79.00 ($79)
 - [Guard Retention Anthology Bundle By Lachlan Giles & Ariel Tabak](https://bjjfanatics.com/products/guard-retention-anthology-bundle-by-lachlan-giles-ariel-tabak):  ($247)
 - [The Guard Retention Anthology: Around And Under By Lachlan Giles & Ariel Tabak](https://bjjfanatics.com/products/the-guard-retention-anthology-by-lachlan-giles-ariel-tabak):  ($127)
 - [The Guard Retention Anthology: Through The Legs And Close Range By Lachlan Giles & Ariel Tabak](https://bjjfanatics.com/products/the-guard-retention-anthology-through-the-legs-and-close-range-by-lachlan-giles-ariel-tabak):  ($127)
@@ -19,4 +19,4 @@ Current prices:
 - [The Fastest Way: To Become An Effective Guard Passer (No Gi) By John Danaher](https://bjjfanatics.com/products/the-fastest-way-to-become-an-effective-guard-passer-no-gi-by-john-danaher):  ($197)
 - [The Best Marcelo Garcia Techniques Taught By His Black Belt Instructors By Team Marcelo Garcia](https://bjjfanatics.com/products/the-best-marcelo-garcia-techniques-taught-by-his-black-belt-instructors-by-team-marcelo-garcia):  ($127)
 - [Octopus Guard 2.0 by Craig Jones](https://bjjfanatics.com/products/octopus-guard-2-0-by-craig-jones):  ($197)
-- [Strategic Guard Passing and Pinning by Chris Paines](https://bjjfanatics.com/collections/new-releases/products/strategic-guard-passing-and-pinning-by-chris-paines):  ($127)
+- [Strategic Guard Passing and Pinning by Chris Paines](https://bjjfanatics.com/collections/new-releases/products/strategic-guard-passing-and-pinning-by-chris-paines): $127.00 ($127)
